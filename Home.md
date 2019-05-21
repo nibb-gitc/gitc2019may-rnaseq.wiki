@@ -53,7 +53,7 @@
 
 ### UNIX/R 入門
 
-  * [NIBB GI トレーニングコース 2019年5月 準備編]
+  * [NIBB GI トレーニングコース 2019年5月 準備編](https://github.com/nibb-unix/gitc201905-unix/wiki)
 
 UNIX 環境の構築に関する資料
 
