@@ -14,7 +14,7 @@ RNA-seqの主な目的を、2つ挙げなさい。
 
 * [UNIX入門（コーステキスト）](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/1_UNIX.pdf)
 
-1. UNIXの階層型ディレクトリの構造を理解する。（印刷版Rコーステキスト p5-11上、PDF版Rコーステキスト p8-21上に該当）
+1. UNIXの階層型ディレクトリの構造を理解する。（印刷版UNIXコーステキスト p5-11上、PDF版UNIXコーステキスト p8-21上に該当）
 
 2. 次のコマンドに習熟しておく。テキストの該当ページを参照。
 
