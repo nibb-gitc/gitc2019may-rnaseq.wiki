@@ -12,9 +12,10 @@ RNA-seqの主な目的を、2つ挙げなさい。
 
 トレーニングコースでのほとんどの操作はUNIX環境のコマンドラインで行います。UNIXのコマンドライン操作に慣れ、基本的なコマンドは把握しておいて下さい。トレーニングコース準備編のUNIX入門を全て把握する事が理想ではありますが、短期間で完全にマスターする事は困難です。本コース受講に際しては、最低限以下の内容までは把握して臨んでください。
 
-* [UNIX入門（コーステキスト）] {要リンク} 
+* [UNIX入門（コーステキスト）](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/1_UNIX.pdf)
 
-1. UNIXの階層型ディレクトリの構造を理解する。（UNIXコーステキスト 印刷版・PDF版 共にp5-11に該当）
+1. UNIXの階層型ディレクトリの構造を理解する。（印刷版Rコーステキスト p5-11上、PDF版Rコーステキスト p8-21上に該当）
+
 2. 次のコマンドに習熟しておく。テキストの該当ページを参照。
 
 ファイル操作系
@@ -30,9 +31,9 @@ less, cat, head, tail, wc, grep
 
 コースではRを使った解析を行います。Rの基本的な操作に慣れておいてください。
 
-習熟度の目安としては、plotによる散布図の作製まで（印刷版Rコーステキスト p59-78上、PDF版Rコーステキスト pX-X上に該当）は最低限マスターしておくこと。
+習熟度の目安としては、plotによる散布図の作製まで（印刷版Rコーステキスト p59-78上、PDF版Rコーステキスト p1-40上に該当）は最低限マスターしておくこと。
 
-* [R入門（コーステキスト）] {要リンク}
+* [R入門（コーステキスト）](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/3_R.pdf)
 
 ## 統計学に関する宿題
 
@@ -53,5 +54,5 @@ less, cat, head, tail, wc, grep
 * [問題資料](https://github.com/nibb-gitc/gitc2019may-rnaseq/raw/master/homework/NGSreview.pdff)
 
 * 参考資料
-    + [NGS基本データフォーマット（コーステキスト）] {要リンク}
-    + [クオリティコントロールとNGS基本ツール（コーステキスト）] {要リンク}
+    + [NGS基本データフォーマット（コーステキスト）](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/4_NGSformat.pdf)
+    + [クオリティコントロールとNGS基本ツール（コーステキスト）](https://github.com/nibb-unix/gitc201905-unix/blob/master/documents/5_qual_tool.pdf)
