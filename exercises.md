@@ -1,13 +1,13 @@
 ## 練習問題
 
 * [ex8](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex8) -- NGS基礎復習問題集
-* [[ex3]] -- data import and visualization
-* [[ex4]] -- MA plot
-* [[ex16]] -- Volcano plot
-* [[ex2]] -- Transcript-based RNA-seq pipeline (mapping and counting)
-* [[ex1]] -- Genome-based RNA-seq pipeline (mapping and counting)
-* [[ex5]] -- edgeR (classic)
-* [[ex12]] -- [advanced] edgeR (linear model)
+* [ex3](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex3) -- data import and visualization
+* [ex4](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex4/_edit) -- MA plot
+* [ex16](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex16) -- Volcano plot
+* [ex2](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex2) -- Transcript-based RNA-seq pipeline (mapping and counting)
+* [ex1](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex1) -- Genome-based RNA-seq pipeline (mapping and counting)
+* [ex5](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex5) -- edgeR (classic)
+* [ex12](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex12) -- [advanced] edgeR (linear model)
 * [[ex6]] -- clustering and PCA
 * [[ex9]] -- [advanced] Trinityによる de novo assembly
 * [[ex10]] -- Gene set analysis
