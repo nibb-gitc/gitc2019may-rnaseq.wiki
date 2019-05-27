@@ -2,7 +2,7 @@
 
 * [ex8](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex8) -- NGS基礎復習問題集
 * [ex3](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex3) -- data import and visualization
-* [ex4](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex4/_edit) -- MA plot
+* [ex4](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex4/) -- MA plot
 * [ex16](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex16) -- Volcano plot
 * [ex2](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex2) -- Transcript-based RNA-seq pipeline (mapping and counting)
 * [ex1](https://github.com/nibb-gitc/gitc2019mar-rnaseq/wiki/ex1) -- Genome-based RNA-seq pipeline (mapping and counting)
