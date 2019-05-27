@@ -25,7 +25,7 @@
 * [RNA-seq 入門 概論](https://github.com/nibb-gitc/gitc2019may-rnaseq/blob/master/textbook/01-GITC1905-overview_HO.pdf)
 * [NGS 基本フォーマットとツール 復習と補足](https://github.com/nibb-gitc/gitc2019may-rnaseq/blob/master/textbook/02-NGS_advanced.pdf)
 * [NGS 基本ツール：IGV](https://github.com/nibb-gitc/gitc2019may-rnaseq/blob/master/textbook/03-IGV.pdf)
-* [統計学入門](https://github.com/nibb-gitc/gitc2019may-rnaseq/blob/master/textbook/04-statistics.pdf
+* [統計学入門](https://github.com/nibb-gitc/gitc2019may-rnaseq/blob/master/textbook/04-statistics.pdf)
 * [RNA-seq の解析パイプライン：基礎](https://github.com/nibb-gitc/gitc2019may-rnaseq/blob/master/textbook/05-GITC1905-RNAseqPLbasic_HO.pdf)
 * [RNA-seq：トランスクリプトベース](https://github.com/nibb-gitc/gitc2019may-rnaseq/blob/master/textbook/06-GITC1905-RNAseqTranscriptBased_HO.pdf)
 * [RNA-seq：ゲノムベース](https://github.com/nibb-gitc/gitc2019may-rnaseq/blob/master/textbook/07-RNA-Seq_genome_base.pdf)
