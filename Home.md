@@ -108,4 +108,4 @@ Rの基礎とプログラミング技法(丸善出版)  U.リゲス著　石田�
 [[Tips]]
 
 ## アンケート
-* [コース受講後にアンケートにご協力ください。]
+* [コース受講後にアンケートにご協力ください。](https://docs.google.com/forms/d/e/1FAIpQLSf0sn5r1xJOejkjSOB7oOAnI2qeenR2qDBPNgWbn5P-IxgWjg/closedform)
