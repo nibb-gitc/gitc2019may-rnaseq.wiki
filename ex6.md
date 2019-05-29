@@ -8,14 +8,9 @@
 ### 準備
 
 ```R
-library(colorspace)
-library(dendextend)
-library(gplots)
-
 source("~/data/MS/multivariate_analysis_source.R")
 
-inputMatrix <- read.delim("~/data/MS/Sato_A_thaliana-P_syringae_arvRpt2_6h_expRatio_small.txt", 
-               header=TRUE, row.name=1)
+inputMatrix<- read.delim("~/data/MS/Sato_A_thaliana-P_syringae_arvRpt2_6h_expRatio_small.txt", header=TRUE, row.name=1)
 heatmapColors <- colorpanel(10, low="blue", mid="white", high="orange")
 ```
 ### 実行
@@ -26,8 +21,7 @@ heatmap.2(as.matrix(inputMatrix),
           scale="none",           # 発現量比のスケーリング無し
           trace="none",           # heatmap.2デフォルトのトレースをキャンセル
           # ヒートマップのマス目設定
-          sepcolor="black", colsep=0:ncol(inputMatrix), rowsep=0:nrow(inputMatrix),
-          sepwidth=c(0.01, 0.01), 
+          sepcolor="black", colsep=0:ncol(inputMatrix), rowsep=0:nrow(inputMatrix), sepwidth=c(0.01, 0.01), 
           density.info="none",    # ヒストグラム
           col=heatmapColors,
           cexRow=(0.2 + 1/log10(nrow(inputMatrix)))/3*2,
@@ -35,11 +29,10 @@ heatmap.2(as.matrix(inputMatrix),
 )
 ```
 
-#### 2. 次にコサイン係数（ベクトルの角度）を距離尺度としたヒートマップを描いてみる。コサイン係数は関数が無いので自作する。
+#### 2. 次にコサイン係数（ベクトルの角度）を距離尺度としたヒートマップを描いてみる。
+（コサイン係数は関数を自作しているが、同様の関数がlsaパッケージのcosine関数として入手できる）
 
-multivariate_analysis_source.R の中で定義してある。中身を確認してみよう。
-
-上で、source()コマンドで読み込み済み。
+multivariate_analysis_source.R の中で定義してある。中身を確認してみよう（source()コマンドで読み込み済み）。
 
 #### 3. 上記関数とas.dist関数を使ってコサイン係数の距離行列を求め、hclust関数でクラスタリングを実行する。
 ```R
@@ -128,4 +121,5 @@ kmeans(t(inputMatrix), centers=3)$cluster
 を繰り返し、結果の安定性やクラスタリングのされ方を指標に結果を評価しなさい。
 
 ヒント: centers引数、iter.max引数を調整することにより、結果が変化します。
+
 
