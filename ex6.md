@@ -8,6 +8,9 @@
 ### 準備
 
 ```R
+library(dendextend)
+library(gplots)
+
 source("~/data/MS/multivariate_analysis_source.R")
 
 inputMatrix<- read.delim("~/data/MS/Sato_A_thaliana-P_syringae_arvRpt2_6h_expRatio_small.txt", header=TRUE, row.name=1)
