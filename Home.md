@@ -76,6 +76,8 @@ NGS Informatics
 * [StringTie] (http://www.ccb.jhu.edu/software/stringtie/)
 * [Trinity] (https://github.com/trinityrnaseq/trinityrnaseq/wiki)
 * [Salmon] (https://combine-lab.github.io/salmon/)
+* [SRAtoolkit] (https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=toolkit_doc&f=std)
+* [cutadapt] (https://cutadapt.readthedocs.io/en/stable/)
 
 R
 * [R home] (http://cran.r-project.org/)
