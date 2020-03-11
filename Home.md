@@ -4,7 +4,7 @@
 
 「RNA-seq解析入門」
 
-[公式HP@基生研](http://www.nibb.ac.jp/gitc/2019-2nd/index.html)
+[公式HP@NIBB](http://www.nibb.ac.jp/gitc/2019-2nd/index.html)
 
 ## 宿題
 
